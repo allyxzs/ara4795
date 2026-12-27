@@ -1,0 +1,10 @@
+name: ara4795
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Theatre Production Planner — Local theatre production planner with goals, tasks, deadlines and on-device reminders (ARA 4795, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4795:
+    main: src/main.cr
