@@ -1,0 +1,33 @@
+{
+ "n": 4795,
+ "name": "Theatre Production Planner",
+ "function": "Local theatre production planner with goals, tasks, deadlines and on-device reminders",
+ "palette": "#f1fa8c",
+ "layout": "spotlight",
+ "port": 47950,
+ "defaults": [
+  58.0,
+  14.5,
+  1.0,
+  10.0
+ ],
+ "result": [
+  43.5,
+  4.35,
+  24.5,
+  25.0
+ ],
+ "inputs": [
+  "Planned production tasks",
+  "Already done",
+  "Done per week",
+  "Weeks in the plan"
+ ],
+ "outputs": [
+  "Still to do",
+  "Needed per week",
+  "Projected by the deadline",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"24\" y=\"30\" width=\"72\" height=\"56\" rx=\"8\" fill=\"none\" stroke=\"#f1fa8c\" stroke-width=\"6\"/><path d=\"M24 48 h72 M42 30 v56 M78 30 v56\" stroke=\"#f1fa8c\" stroke-width=\"5\"/><circle cx=\"60\" cy=\"66\" r=\"7\" fill=\"#f1fa8c\"/></svg>"
+}
